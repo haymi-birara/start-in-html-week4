@@ -1,0 +1,80 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+img {
+  width: 100%;
+  display: block;
+}
+/* common for the header&footer   ******************/
+.same-style {
+  background-color: #32495d;
+  color: #fff;
+  text-align: center;
+  font-size: 1.5rem;
+}
+/* header only */
+header {
+  padding: 15px 0;
+}
+/* for the 2  puppies sections ************************/
+.puppies-container {
+  width: 80%;
+  margin: 0 auto;
+}
+.puppy1,
+.puppy4 {
+  margin: 35px 0;
+}
+.middle-text {
+  display: none;
+}
+.more-text {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 35px 0;
+}
+/* footer only */
+footer {
+  padding: 40px 0;
+}
+
+/* media query  ************************************* */
+@media (min-width: 768px) {
+  /* reset styles */
+  .puppy1,
+  .puppy4 {
+    margin: 0;
+  }
+  /* reset style end */
+  .banner {
+    margin-bottom: 84px;
+  }
+  footer {
+    margin-top: 90px;
+  }
+  /*  for the top& bottom puppies section**/
+  .puppies-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  .top-puppies div {
+    width: 32%;
+  }
+  /* .top-puppies img{
+    display: block;
+  } */
+  .middle-text {
+    background-color: #e94e5f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .middle-text p {
+    font-size: 3rem;
+    text-align: center;
+  }
+  .bottom-puppies div {
+    width: 45%;
+  }
+}

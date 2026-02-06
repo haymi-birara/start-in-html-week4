@@ -1,0 +1,28 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.navigater {
+  background-color: orange;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 150px;
+  margin: 20px auto;
+}
+a {
+  text-decoration: none;
+  color: black;
+  border: 5px solid seagreen;
+  width: 18%;
+  text-align: center;
+}
+.section {
+  width: 56%;
+  margin: 20px auto;
+  border: solid 5px pink;
+}
+p {
+  text-align: center;
+}
